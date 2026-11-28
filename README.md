@@ -43,7 +43,7 @@ docker compose up -d
 docker compose ps             # os dois serviços devem aparecer como "healthy"
 ```
 
-### Teste de fumaça
+### Smoke Test
 
 ```bash
 # Banco: extensão e hypertable criadas
