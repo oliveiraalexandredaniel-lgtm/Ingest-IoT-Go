@@ -29,7 +29,6 @@ docker-compose.yml infraestrutura base
 
 - [x] Etapa 1: ambiente base em Docker (broker + banco com esquema)
 - [x] Simulador de sensores (protótipo)
-- [ ] Etapa 1: relatório preliminar e levantamento bibliográfico (`docs/`)
 - [ ] Etapa 2: middleware com Worker Pool e janelamento
 - [ ] Etapa 3: integração com o banco e validação dos dados
 
@@ -68,4 +67,4 @@ docker compose up -d
 ```
 
 > A configuração do Mosquitto permite acesso anônimo e é só para desenvolvimento.
-# Ingest-o-o-IoT-Go
+# Ingest-IoT-Go
