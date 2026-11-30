@@ -1,4 +1,4 @@
-# Ingest-O-IoT-Go: Ingestão Otimizada para IoT em Go
+# Ingest-IoT-Go: Ingestão Otimizada para IoT em Go
 
 Middleware concorrente em Go para ingestão, pré-processamento em memória e persistência de telemetria industrial (IIoT).
 Projeto de Iniciação Científica (FATEC SJC / LABSCA - ITA).
